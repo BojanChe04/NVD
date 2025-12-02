@@ -42,3 +42,5 @@ class ChartService {
 }
 
 export default ChartService;
+
+

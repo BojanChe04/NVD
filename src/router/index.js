@@ -6,13 +6,15 @@ import InvestInCoinsComponent from "../components/InvestInCoinsComponent.vue";
 import { createRouter, createWebHistory } from "vue-router";
 import WalletComponent from "../components/WalletComponent.vue";
 import PortfolioComponent from "../components/PortfolioComponent.vue";
+import PopularCoinsChart from "../components/PopularCoinsChart.vue";
 const routes = [
     {path: '/', component: HomePageComponent},
     {path: '/login', component: LoginComponent},
     {path: '/register', component: RegisterComponent},
     {path: '/invest/:coinName', component: InvestInCoinsComponent},
     {path: '/wallet', component: WalletComponent},
-    {path: '/portfolio', component: PortfolioComponent}
+    {path: '/portfolio', component: PortfolioComponent},
+    { path: '/popular', component: PopularCoinsChart }
 ]
 
 const router = createRouter({
