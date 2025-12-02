@@ -7,6 +7,7 @@ import { createRouter, createWebHistory } from "vue-router";
 import WalletComponent from "../components/WalletComponent.vue";
 import PortfolioComponent from "../components/PortfolioComponent.vue";
 import PopularCoinsChart from "../components/PopularCoinsChart.vue";
+import LiveMarketComponent from "../components/LiveMarketComponent.vue";
 const routes = [
     {path: '/', component: HomePageComponent},
     {path: '/login', component: LoginComponent},
@@ -14,7 +15,8 @@ const routes = [
     {path: '/invest/:coinName', component: InvestInCoinsComponent},
     {path: '/wallet', component: WalletComponent},
     {path: '/portfolio', component: PortfolioComponent},
-    { path: '/popular', component: PopularCoinsChart }
+    { path: '/popular', component: PopularCoinsChart },
+    { path: '/liveMarket', component: LiveMarketComponent },
 ]
 
 const router = createRouter({

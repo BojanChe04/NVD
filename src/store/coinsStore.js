@@ -3,7 +3,7 @@ import { ref } from 'vue'
 import CoinService from '../service/CoinService'
 
 export const useCoinsStore = defineStore('coin', ()=>{
-    
+
     const coinDataTop50 = ref([])
 
     const fetchCoins = async () => {
@@ -17,3 +17,5 @@ export const useCoinsStore = defineStore('coin', ()=>{
     }
     return {coinDataTop50, fetchCoins}
 })
+
+
